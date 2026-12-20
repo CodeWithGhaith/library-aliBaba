@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ali Baba Distribution | Librairie – Tunis</title>
+  <meta name="description" content="Ali Baba Distribution – Librairie à Cité Ibn Khaldoun, Tunis. Téléphone, e-mail, Instagram, Facebook et TikTok.">
+  <meta name="theme-color" content="#101F05">
+
+  <!-- Open Graph (Instagram / Facebook previews) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ali Baba Distribution – Librairie, Tunis">
+  <meta property="og:description" content="1, Rue 9590 – Cité Ibn Khaldoun, Tunis · Tél. 25 787 546">
+  <meta property="og:locale" content="fr_TN">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="preload" href="lamp.webp" as="image" type="image/webp">
+  <link rel="preload" href="fonts/great-vibes-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Atmosphere: suede grain + soft diagonal light, like the card mockup -->
+  <div class="bg" aria-hidden="true">
+    <span class="bg-band bg-band--a"></span>
+    <span class="bg-band bg-band--b"></span>
+    <span class="bg-grain"></span>
+  </div>
+
+  <main class="page">
+
+    <button class="share-btn" id="shareBtn" type="button" aria-label="Partager cette page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M12 3l-4 4M12 3l4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <!-- ============ TITLE ============ -->
+    <header class="hero">
+      <!-- magic lamp: smoke rises from the spout and the name appears -->
+      <svg class="lamp" viewBox="-70 -300 1070 817" aria-hidden="true" focusable="false">
+        <defs>
+          <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+            <stop offset="0" stop-color="#F6E7BC" stop-opacity=".5"/>
+            <stop offset=".55" stop-color="#D9BE86" stop-opacity=".15"/>
+            <stop offset="1" stop-color="#D9BE86" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="smokeGrad" x1="0" y1="1" x2="0" y2="0">
+            <stop offset="0" stop-color="#FFF4CF" stop-opacity=".95"/>
+            <stop offset="1" stop-color="#D9BE86" stop-opacity=".35"/>
+          </linearGradient>
+          <path id="star" d="M0-40 L9-9 L40 0 L9 9 L0 40 L-9 9 L-40 0 L-9-9Z"/>
+        </defs>
+
+        <circle class="lamp-glow" cx="450" cy="250" r="520" fill="url(#glow)"/>
+
+        <g class="lamp-float">
+          <!-- smoke wisps from the spout -->
+          <g class="smoke" fill="none" stroke="url(#smokeGrad)" stroke-linecap="round">
+            <path class="w1" pathLength="1" d="M8 174 C-30 110 80 70 30 0 C-10 -60 90 -110 50 -190 C30 -230 60 -260 48 -285" stroke-width="20"/>
+            <path class="w2" pathLength="1" d="M16 178 C70 120 -10 70 60 10 C110 -35 40 -100 90 -170 C110 -205 90 -245 105 -280" stroke-width="15"/>
+            <path class="w3" pathLength="1" d="M4 180 C-50 140 20 90 -30 30 C-60 -15 -10 -70 -35 -130 C-48 -170 -20 -215 -30 -265" stroke-width="12"/>
+          </g>
+
+          <!-- the lamp (supplied artwork) -->
+          <image href="lamp.webp" x="0" y="0" width="700" height="517"/>
+
+          <!-- sparkles -->
+          <use class="sp sp1" href="#star" x="120" y="70" fill="#FFF4CF"/>
+          <use class="sp sp2" href="#star" x="965" y="70" fill="#FFF4CF"/>
+          <use class="sp sp3" href="#star" x="690" y="-50" fill="#F6E7BC"/>
+          <use class="sp sp4" href="#star" x="300" y="40" fill="#F6E7BC"/>
+        </g>
+      </svg>
+
+      <h1 class="title">
+        <span class="script">Ali Baba</span>
+        <span class="caps">Distribution</span>
+        <svg class="spark spark-a" viewBox="-10 -10 20 20" aria-hidden="true"><path d="M0-9 L2.2-2.2 L9 0 L2.2 2.2 L0 9 L-2.2 2.2 L-9 0 L-2.2-2.2Z" fill="currentColor"/></svg>
+        <svg class="spark spark-b" viewBox="-10 -10 20 20" aria-hidden="true"><path d="M0-9 L2.2-2.2 L9 0 L2.2 2.2 L0 9 L-2.2 2.2 L-9 0 L-2.2-2.2Z" fill="currentColor"/></svg>
+        <svg class="spark spark-c" viewBox="-10 -10 20 20" aria-hidden="true"><path d="M0-9 L2.2-2.2 L9 0 L2.2 2.2 L0 9 L-2.2 2.2 L-9 0 L-2.2-2.2Z" fill="currentColor"/></svg>
+      </h1>
+      <p class="kicker"><span>Librairie</span></p>
+    </header>
+
+    <!-- ============ ACTIONS ============ -->
+    <div class="cta">
+      <a class="btn btn-gold" href="tel:+21625787546" aria-label="Appeler le 25 787 546">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.2l1.6 4.2-2 1.3a11.5 11.5 0 0 0 5.7 5.7l1.3-2 4.2 1.6V18a2 2 0 0 1-2.2 2A15 15 0 0 1 3 6.2 2 2 0 0 1 5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Appeler</span>
+        <!-- <span class="btn-num" dir="ltr">+216 25 787 546</span> -->
+      </a>
+    </div>
+
+    <!-- ============ COORDONNÉES ============ -->
+    <section class="contacts" aria-labelledby="contacts-title">
+      <h2 id="contacts-title" class="sr-only">Nous contacter</h2>
+
+      <ul class="list">
+
+        <li>
+          <a class="row" href="mailto:libnesrine@gmail.com" aria-label="Envoyer un e-mail à libnesrine@gmail.com">
+            <span class="row-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+            </span>
+            <span class="row-text">
+              <span class="row-label">E-mail</span>
+            </span>
+            <svg class="row-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </li>
+
+        <li>
+          <a class="row" href="https://www.instagram.com/libalibaba5/" target="_blank" rel="noopener noreferrer"
+             aria-label="Instagram @libalibaba5 – ouvre un nouvel onglet">
+            <span class="row-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <span class="row-text">
+              <span class="row-label">Instagram</span>
+            </span>
+            <svg class="row-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </li>
+
+        <li>
+          <a class="row" href="https://www.facebook.com/search/top?q=Ali%20Baba%20Distribution" target="_blank" rel="noopener noreferrer"
+             aria-label="Facebook Ali Baba Distribution – ouvre un nouvel onglet">
+            <span class="row-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8.4h2.83l.42-3.28h-3.25V8.2c0-.95.26-1.6 1.63-1.6h1.74V3.67c-.3-.04-1.33-.13-2.53-.13-2.5 0-4.22 1.53-4.22 4.34v2.42H7.3v3.28h2.82V22h3.38Z"/></svg>
+            </span>
+            <span class="row-text">
+              <span class="row-label">Facebook</span>
+            </span>
+            <svg class="row-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </li>
+
+        <li>
+          <a class="row" href="https://www.tiktok.com/@lib_Ali_BaBa" target="_blank" rel="noopener noreferrer"
+             aria-label="TikTok @lib_Ali_BaBa – ouvre un nouvel onglet">
+            <span class="row-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.3v13.9c0 1.6-1.3 2.9-2.9 2.9a2.9 2.9 0 0 1-2.9-2.9c0-1.6 1.3-2.9 2.9-2.9.3 0 .6.05.9.13v-3.35a6.2 6.2 0 0 0-.9-.07 6.24 6.24 0 1 0 6.24 6.24V8.7a7.9 7.9 0 0 0 4.6 1.47V6.85a4.6 4.6 0 0 1-4.6-4.6V2Z"/></svg>
+            </span>
+            <span class="row-text">
+              <span class="row-label">TikTok</span>
+            </span>
+            <svg class="row-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </li>
+
+        <li>
+          <a class="row" href="https://maps.app.goo.gl/HXRj8jqysgrTaoTD9"
+             target="_blank" rel="noopener noreferrer" aria-label="Adresse – ouvrir dans Google Maps, nouvel onglet">
+            <span class="row-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg>
+            </span>
+            <span class="row-text">
+              <span class="row-label">Adresse</span>
+            </span>
+            <svg class="row-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </li>
+
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year">2026</span> Ali Baba Distribution</p>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
